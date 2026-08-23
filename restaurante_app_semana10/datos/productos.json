@@ -1,0 +1,8 @@
+[
+    {
+        "id": 1,
+        "nombre": "hamburguesa",
+        "precio": 6.0,
+        "categoria": "comida"
+    }
+]
